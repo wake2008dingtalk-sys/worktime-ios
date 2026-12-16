@@ -30,7 +30,7 @@ ios/App/App/Info.plist      定位权限文案 + UIBackgroundModes(location)
 ## 构建
 
 ```
-GitHub Actions → Build iOS (simulator check) → workflow_dispatch
+GitHub Actions → Build iOS (simulator check) → workflow_dispatch（runner: macos-15-intel，arm64 配额抢不到时用 intel 更稳）
 或本地 macOS：npm install && npx cap sync ios，Xcode 打开 ios/App/App.xcworkspace
 ```
 
