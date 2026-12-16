@@ -1,0 +1,495 @@
+{
+  "version": "1.0.1",
+  "platform": "ios",
+  "updated": "2026-12-16",
+  "source": "worktime-app/features.json (57 items)",
+  "counts": {
+    "total": 60,
+    "same": 52,
+    "removed": 5,
+    "adapted": 1,
+    "iosOnly": 2
+  },
+  "features": [
+    {
+      "id": "I-F01",
+      "from": "F01",
+      "group": "打卡",
+      "name": "上班签到",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F02",
+      "from": "F02",
+      "group": "打卡",
+      "name": "下班签退",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F03",
+      "from": "F03",
+      "group": "打卡",
+      "name": "手动补录",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F04",
+      "from": "F04",
+      "group": "打卡",
+      "name": "未签退提醒",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F05",
+      "from": "F05",
+      "group": "打卡",
+      "name": "迟到判定",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F06",
+      "from": "F06",
+      "group": "打卡",
+      "name": "早退修正",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F07",
+      "from": "F07",
+      "group": "定位",
+      "name": "多采样择优定位",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F08",
+      "from": "F08",
+      "group": "定位",
+      "name": "精度显示与精度圈",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F09",
+      "from": "F09",
+      "group": "围栏",
+      "name": "围栏半径设置",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F10",
+      "from": "F10",
+      "group": "围栏",
+      "name": "围栏内外判定",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F11",
+      "from": "F11",
+      "group": "围栏",
+      "name": "围栏圆与雷达扫描",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F12",
+      "from": "F12",
+      "group": "地图",
+      "name": "百度地图加载与离线回退",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F13",
+      "from": "F13",
+      "group": "地图",
+      "name": "图层切换（标准/卫星/混合/路况）",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F14",
+      "from": "F14",
+      "group": "地图",
+      "name": "缩放与回到我的位置",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F15",
+      "from": "F15",
+      "group": "地图",
+      "name": "工作点标记（工字三角）",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F16",
+      "from": "F16",
+      "group": "地图",
+      "name": "工作地址条",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F17",
+      "from": "F17",
+      "group": "工作地点",
+      "name": "地点搜索",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F18",
+      "from": "F18",
+      "group": "工作地点",
+      "name": "设为当前位置",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F19",
+      "from": "F19",
+      "group": "工作地点",
+      "name": "坐标微调",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F20",
+      "from": "F20",
+      "group": "工时",
+      "name": "班次设置（上下班/午休）",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F21",
+      "from": "F21",
+      "group": "工时",
+      "name": "周期班次（每天卡片）",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F22",
+      "from": "F22",
+      "group": "工时",
+      "name": "单日覆盖（班次编辑）",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F23",
+      "from": "F23",
+      "group": "工时",
+      "name": "工时计算与快照冻结",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F24",
+      "from": "F24",
+      "group": "工时",
+      "name": "休息日不计薪",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F25",
+      "from": "F25",
+      "group": "薪资",
+      "name": "时薪与计薪方式",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F26",
+      "from": "F26",
+      "group": "薪资",
+      "name": "每日工时目标",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F27",
+      "from": "F27",
+      "group": "薪资",
+      "name": "金额计算",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F28",
+      "from": "F28",
+      "group": "统计",
+      "name": "月历（日期/工时/金额）",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F29",
+      "from": "F29",
+      "group": "统计",
+      "name": "月份切换与下月排班预览",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F30",
+      "from": "F30",
+      "group": "统计",
+      "name": "月度统计表",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F31",
+      "from": "F31",
+      "group": "统计",
+      "name": "假期标记",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F32",
+      "from": "F32",
+      "group": "统计",
+      "name": "趋势图",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F33",
+      "from": "F33",
+      "group": "数据",
+      "name": "导出 JSON",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F34",
+      "from": "F34",
+      "group": "数据",
+      "name": "导出 CSV",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F35",
+      "from": "F35",
+      "group": "数据",
+      "name": "导入备份",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F36",
+      "from": "F36",
+      "group": "数据",
+      "name": "数据管理页",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F37",
+      "from": "F37",
+      "group": "数据",
+      "name": "撤销一步",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F38",
+      "from": "F38",
+      "group": "云同步",
+      "name": "微信绑定",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F39",
+      "from": "F39",
+      "group": "云同步",
+      "name": "自动同步（上传/下载）",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F40",
+      "from": "F40",
+      "group": "云同步",
+      "name": "手动同步与全量重传",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F41",
+      "from": "F41",
+      "group": "云同步",
+      "name": "同步自检",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F42",
+      "from": "F42",
+      "group": "应用",
+      "name": "应用内更新",
+      "status": "removed",
+      "note": "应用内更新（Android 下载 APK；iOS 由 App Store 负责，设置页只留说明）"
+    },
+    {
+      "id": "I-F43",
+      "from": "F43",
+      "group": "应用",
+      "name": "启动动画（首次/快版）",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F44",
+      "from": "F44",
+      "group": "应用",
+      "name": "返回键分层",
+      "status": "removed",
+      "note": "返回键分层（硬件返回键；iOS 无此键，走系统手势）"
+    },
+    {
+      "id": "I-F45",
+      "from": "F45",
+      "group": "应用",
+      "name": "设置页五组",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F46",
+      "from": "F46",
+      "group": "应用",
+      "name": "诊断行",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F47",
+      "from": "F47",
+      "group": "应用",
+      "name": "隐私与条款",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F48",
+      "from": "F48",
+      "group": "应用",
+      "name": "AI 助手面板",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F49",
+      "from": "F49",
+      "group": "围栏",
+      "name": "视角自动解锁与回中",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F50",
+      "from": "F50",
+      "group": "统计表",
+      "name": "逐日修改（含无记录日补录）",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F51",
+      "from": "F51",
+      "group": "统计表",
+      "name": "补录留痕与自查",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F52",
+      "from": "F52",
+      "group": "概览",
+      "name": "空状态带出口（今日无记录）",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F53",
+      "from": "F53",
+      "group": "更新",
+      "name": "更新检测提速（多源竞速 + 硬超时）",
+      "status": "removed",
+      "note": "更新检测多源竞速（iOS 不检查版本）"
+    },
+    {
+      "id": "I-F54",
+      "from": "F54",
+      "group": "应用",
+      "name": "后台保活自检",
+      "status": "removed",
+      "note": "后台保活自检（精确闹钟/电池白名单/前台服务均 Android 概念）"
+    },
+    {
+      "id": "I-F55",
+      "from": "F55",
+      "group": "应用",
+      "name": "自定义壁纸",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I-F56",
+      "from": "F56",
+      "group": "应用",
+      "name": "跟随系统字体",
+      "status": "removed",
+      "note": "跟随系统字体（WebView textZoom；iOS 未实现）"
+    },
+    {
+      "id": "I-F57",
+      "from": "F57",
+      "group": "应用",
+      "name": "字体样式",
+      "status": "same",
+      "note": "与 Android 共用网页层逻辑，iOS 原生能力由 WorkTimePlugin.swift 补齐"
+    },
+    {
+      "id": "I58",
+      "from": null,
+      "group": "打卡与定位",
+      "name": "苹果后台定位补签（显著位置变化 + 圆形围栏监控）",
+      "status": "ios-only",
+      "note": "Swift WorkTimePlugin：CLLocationManager 显著位置变化 + CLCircularRegion；到点且在围栏内写记录 + 本地通知 + signEvent"
+    },
+    {
+      "id": "I59",
+      "from": null,
+      "group": "系统",
+      "name": "iOS 权限引导（始终允许定位）",
+      "status": "ios-only",
+      "note": "Info.plist 三项定位说明 + UIBackgroundModes location；JS 用 wtIsIOS() 分平台文案"
+    },
+    {
+      "id": "I60",
+      "from": "F42",
+      "group": "系统",
+      "name": "设置页「应用更新」改为只读说明",
+      "status": "adapted",
+      "note": "不显示检查按钮，文字告知随 App Store / TestFlight 更新"
+    }
+  ]
+}
