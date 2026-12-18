@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.5",
   "platform": "ios",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "source": "worktime-app/features.json (57 items)",
   "counts": {
-    "total": 60,
-    "same": 52,
+    "total": 61,
+    "same": 53,
     "removed": 5,
     "adapted": 1,
     "iosOnly": 2
@@ -490,6 +490,14 @@
       "name": "设置页「应用更新」改为只读说明",
       "status": "adapted",
       "note": "不显示检查按钮，文字告知随 App Store / TestFlight 更新"
+    },
+    {
+      "id": "I-F58",
+      "from": "F58",
+      "group": "打卡与定位",
+      "name": "未到岗自动休假",
+      "status": "same",
+      "note": "过了下班时间仍无打卡、班次窗口内也没进过围栏 → 当天按休假显示（派生、不写假期数组）；当天打卡/补录/到过围栏自动恢复"
     }
   ]
 }
