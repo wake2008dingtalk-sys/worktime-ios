@@ -1,11 +1,11 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "platform": "ios",
   "updated": "2026-12-22",
   "source": "worktime-app/features.json (57 items)",
   "counts": {
-    "total": 62,
-    "same": 53,
+    "total": 63,
+    "same": 54,
     "removed": 6,
     "adapted": 1,
     "iosOnly": 2
@@ -506,6 +506,14 @@
       "name": "早退自动签退（整点取整+早班标记）",
       "status": "removed",
       "note": "自动签退判定在 Android 原生 WorkTimeService；iOS 原生插件当前仅做围栏自动签到，展示/计算逻辑已同源"
+    },
+    {
+      "id": "I-F60",
+      "from": "F60",
+      "group": "薪资",
+      "name": "当日跟随设置变动",
+      "status": "same",
+      "note": "设置页每日工时旁勾选（默认开）：仅当今日处于工作状态（今日已签到且未签退）时，修改每日上班/下班/午休/时薪/计费模式会立刻应用到今天的班次（dayConfigMap[today].followToday 覆盖今天的周几规则/单独班次）；未签到或已签退不改今天；签退后今天保持定稿；默认值仍按既有规则同步周期班次"
     }
   ]
 }
