@@ -1,5 +1,5 @@
 {
-  "version": "1.0.14",
+  "version": "1.0.15",
   "platform": "ios",
   "updated": "2026-12-22",
   "source": "worktime-app/features.json (57 items)",
@@ -497,7 +497,7 @@
       "group": "打卡与定位",
       "name": "未到岗自动休假",
       "status": "same",
-      "note": "从最早记录日起回溯；同 Android 共用判定；小程序端 1.1.75 同口径（fenceSeen 随云设置）；1.0.10 起只标当月"
+      "note": "从最早记录日起回溯、仅当月；1.1.275 起自动判定出的休假日固化进 DB.holidays（取消开关/跨月/改设置不消失不改变）；同 Android 共用判定"
     },
     {
       "id": "I-F59",
